@@ -1,0 +1,232 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Innofus - Social Tree</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="icon" type="image/png" href="logo.png" />
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Arial', sans-serif;
+      background-color: #000000;
+      text-align: center;
+    }
+
+    .profile-container {
+      border-radius: 20px !important;
+      max-width: 400px !important;
+      margin: auto;
+      background-color: #2C2C2C;
+      padding-bottom: 30px;
+      overflow-x: hidden;
+    }
+
+    .header-bg img {
+      width: 100%;
+      height: auto;
+      border-bottom-left-radius: 50% 20%;
+      border-bottom-right-radius: 50% 20%;
+    }
+
+    .profile-pic {
+      margin-top: -50px;
+    }
+
+    .profile-pic img {
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      border: 5px solid white;
+      object-fit: contain; /* ensures full image is visible */
+      background-color: #000; /* keeps circular background consistent */
+    }
+
+    h1 {
+      font-size: 24px;
+      margin: 10px 0 5px;
+      color: #ffffff;
+    }
+
+    .subtitle {
+      margin: 0;
+      font-size: 14px;
+      color: #ffffff;
+      letter-spacing: 1px;
+      padding-left: 20px;
+      padding-right: 20px;
+    }
+
+    .social-icons {
+      margin: 20px 0;
+    }
+
+    .social-icons i {
+      margin: 0 10px;
+      font-size: 22px;
+      color: #ffffff; /* white icons */
+      cursor: pointer;
+      transition: color 0.3s ease;
+    }
+
+    .social-icons i:hover {
+      color: #00a693; /* Innofus brand color on hover */
+    }
+
+    .buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+      margin: 20px 0;
+    }
+
+    .btn {
+      background-color: white;
+      color: #222;
+      text-decoration: none;
+      padding: 14px 24px;
+      width: 80%;
+      border-radius: 8px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: background 0.3s;
+      font-size: 16px;
+    }
+
+    .btn:hover {
+      background-color: #e4e9dd;
+    }
+
+    .subscription {
+      background-color: #087E8B;
+      border-radius: 20px;
+      padding: 25px;
+      margin: 30px;
+    }
+
+    .subscription h3 {
+      color: #000000;
+      font-size: 20px;
+      text-align: center;
+      margin-bottom: 10px;
+      font-weight: 600;
+    }
+
+    .subscription p {
+      color: #000000;
+      text-align: center;
+      font-size: 14px;
+      margin-bottom: 20px;
+      line-height: 1.4;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+      margin-right: 30px;
+    }
+
+    .form-input {
+      width: 100%;
+      padding: 15px;
+      border: none;
+      border-radius: 25px;
+      background: rgba(255, 255, 255, 0.1);
+      color: white;
+      font-size: 16px;
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .form-input::placeholder {
+      color: rgba(255, 255, 255, 0.6);
+    }
+
+    .form-input:focus {
+      outline: none;
+      border-color: rgba(255, 255, 255, 0.4);
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .subscribe-btn {
+      width: 100%;
+      padding: 15px;
+      background: linear-gradient(45deg, #00a693 0%, #008b7a 100%);
+      color: white;
+      border: none;
+      border-radius: 25px;
+      font-size: 16px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .subscribe-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    .footer {
+      font-size: 12px;
+      color: #fdfbfb;
+      margin-top: 30px;
+    }
+
+    /* Optional: slightly larger profile pic on small screens for balance */
+    @media (max-width: 480px) {
+      .profile-pic img {
+        width: 120px;
+        height: 120px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="profile-container">
+    <div class="header-bg">
+      <img src="LINKTREE-BANNER.jpg" alt="Header Banner">
+    </div>
+    <div class="profile-pic">
+      <img src="Untitled-design-2025-06-13T165529.351-1.png" alt="Innofus" />
+    </div>
+    <h1>Innofus</h1>
+    <p class="subtitle">Flavour • Function • Fun | Sip Bold. Live Loud.</p>
+
+    <div class="social-icons">
+      <a href="https://www.instagram.com/innofus" target="_blank"><i class="fab fa-instagram"></i></a>
+      <a href="https://www.facebook.com/Innofus" target="_blank"><i class="fab fa-facebook"></i></a>
+      <a href="https://in.pinterest.com/Innofus/" target="_blank"><i class="fab fa-pinterest-p"></i></a>
+      <a href="https://www.linkedin.com/company/innofus/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+      <a href="https://www.youtube.com/@Innofus" target="_blank"><i class="fab fa-youtube"></i></a>
+      <a href="https://wa.me/919560992782" target="_blank"><i class="fab fa-whatsapp"></i></a>
+    </div>
+
+    <div class="buttons">
+      <a href="#" class="btn" aria-label="Find Your Flavour - Tea Matchmaker">🎯 Tea Matchmaker (45-sec quiz)</a>
+      <a href="#" class="btn" aria-label="Shop Our Collection">⭐ Shop our Blends</a>
+      <a href="mailto:hello@innofus.com" class="btn" aria-label="Email Us">✉️ Email Us</a>
+    </div>
+
+    <div class="subscription">
+      <h3>Join The Ritual Circle</h3>
+      <p>Sign up to get exclusive email updates directly from me.</p>
+      <form>
+        <div class="form-group">
+          <input type="text" class="form-input" placeholder="First Name" required>
+        </div>
+        <div class="form-group">
+          <input type="email" class="form-input" placeholder="Email" required>
+        </div>
+        <button type="submit" class="subscribe-btn">Subscribe</button>
+      </form>
+    </div>
+
+    <p class="footer"><strong>Innofus</strong></p>
+  </div>
+</body>
+
+</html>
